@@ -2,7 +2,7 @@
    Mar7 Aire Acondicionado · script.js (vanilla, sin dependencias)
    El número de WhatsApp vive SOLO en esta constante.
    ========================================================= */
-const WHATSAPP_NUMERO = "6241109565";
+const WHATSAPP_NUMERO = "5629979548";
 
 (() => {
   "use strict";
